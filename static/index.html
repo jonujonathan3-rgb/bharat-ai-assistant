@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find starting points for Indian public services with clear links to official portals.">
+  <title>Bharat AI Assistant — Public services, made easier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Bharat AI Assistant home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>Bharat<span class="brand-light">.help</span></span>
+    </a>
+    <nav><a href="#explore">Explore services</a><a href="#about">About</a></nav>
+    <span class="prototype-pill"><i></i> Prototype v1</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR GUIDE TO PUBLIC SERVICES</div>
+        <h1>India's services.<br><span>Made simpler.</span></h1>
+        <p class="hero-sub">Find a starting point for everyday government services. Ask a question, get a clear explanation, and follow the official link.</p>
+        <div class="trust-note"><span class="shield">✓</span> Official links · Clear guidance · No fees collected here</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="india-disc"><div class="disc-glow"></div><div class="india-shape">✦</div><span class="disc-label">BHARAT</span></div>
+        <div class="float-card float-card-top"><span class="float-icon saffron">✧</span><span><b>One place to start</b><small>Explore public services</small></span></div>
+        <div class="float-card float-card-bottom"><span class="float-icon green">✓</span><span><b>Source-linked answers</b><small>Go to official portals</small></span></div>
+      </div>
+    </section>
+
+    <section class="workspace" id="explore">
+      <div class="section-heading">
+        <div><div class="eyebrow">ASK BHARAT</div><h2>How can we help today?</h2></div>
+        <span class="online"><i></i> Assistant is ready</span>
+      </div>
+      <div class="chat-shell">
+        <div class="chat-top">
+          <div class="assistant-avatar"><span class="brand-mark mini"><span></span><span></span><span></span></span></div>
+          <div><b>Bharat Assistant</b><small>Public service guide <span class="dot-sep">·</span> Knowledge-base mode</small></div>
+          <button class="clear-btn" id="clearChat" type="button" title="Clear conversation">↻ <span>Reset</span></button>
+        </div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite">
+          <div class="message assistant-message">
+            <div class="message-avatar">B</div>
+            <div class="bubble-wrap"><div class="bubble">Namaste! I'm here to help you find the right starting point for Indian public services. What would you like to know?</div><span class="message-time">Just now</span></div>
+          </div>
+        </div>
+        <div class="suggestions-label">TRY ASKING</div>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="How do I apply for a passport?"><span>▤</span> Passport application</button>
+          <button class="suggestion" data-prompt="Where can I find scholarships?"><span>✧</span> Student scholarships</button>
+          <button class="suggestion" data-prompt="How can I find government schemes?"><span>⌕</span> Government schemes</button>
+          <button class="suggestion" data-prompt="Where do I report online fraud?"><span>◇</span> Report online fraud</button>
+        </div>
+        <form class="composer" id="chatForm">
+          <label class="sr-only" for="messageInput">Ask a question</label>
+          <input id="messageInput" name="message" maxlength="1000" autocomplete="off" placeholder="Ask about a public service..." required>
+          <span class="input-hint">↵</span>
+          <button class="send-btn" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <div class="chat-disclaimer">Prototype guidance only. Always confirm eligibility, fees, documents and deadlines on the official portal.</div>
+      </div>
+    </section>
+
+    <section class="services-section">
+      <div class="section-heading service-heading"><div><div class="eyebrow">QUICK DISCOVERY</div><h2>Explore popular services</h2></div><span class="muted-count">09 TOPICS</span></div>
+      <div class="service-grid" id="serviceGrid">
+        <button class="service-card" data-prompt="Tell me about Aadhaar services"><span class="service-icon icon-orange">▣</span><span><b>Aadhaar services</b><small>Identity & updates</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="How do I apply for a passport?"><span class="service-icon icon-blue">✈</span><span><b>Passport</b><small>Applications & status</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="What is DigiLocker?"><span class="service-icon icon-purple">▤</span><span><b>DigiLocker</b><small>Digital documents</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="Where can I find scholarships?"><span class="service-icon icon-green">✧</span><span><b>Scholarships</b><small>Student opportunities</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="Tell me about PM Kisan"><span class="service-icon icon-yellow">♧</span><span><b>Farmer schemes</b><small>Agriculture support</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="How can I find government schemes?"><span class="service-icon icon-pink">◎</span><span><b>Government schemes</b><small>Discover eligibility</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="How do I submit a public grievance?"><span class="service-icon icon-blue">◉</span><span><b>Public grievances</b><small>Raise an issue</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="Where do I report cybercrime?"><span class="service-icon icon-purple">⌁</span><span><b>Cybercrime</b><small>Report online incidents</small></span><span class="card-arrow">↗</span></button>
+        <button class="service-card" data-prompt="Show me the National Portal of India"><span class="service-icon icon-orange">✦</span><span><b>India portal</b><small>Government directory</small></span><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="notice" id="about"><div class="notice-icon">i</div><div><b>Built for clarity, not confusion.</b><p>Bharat.help is an independent learning project, not a government website. It does not process applications, collect payments, or guarantee eligibility. Verify important details with the relevant department.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="/"><span class="brand-mark"><span></span><span></span><span></span></span><span>Bharat<span class="brand-light">.help</span></span></a><span>Made as a learning project <span class="footer-dot">•</span> Not an official government service</span><a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer">National Portal of India ↗</a></footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
